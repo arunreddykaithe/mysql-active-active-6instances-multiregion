@@ -1,0 +1,31 @@
+connection_summary = {
+  "region1" = {
+    "instance_a" = "mysql -h mysql-active-us-east-2-a.cnhlgpb2a5r7.us-east-2.rds.amazonaws.com -u admin -p"
+    "instance_b" = "mysql -h mysql-active-us-east-2-b.cnhlgpb2a5r7.us-east-2.rds.amazonaws.com -u admin -p"
+    "instance_c" = "mysql -h mysql-active-us-east-2-c.cnhlgpb2a5r7.us-east-2.rds.amazonaws.com -u admin -p"
+  }
+  "region2" = {
+    "instance_a" = "mysql -h mysql-active-us-west-2-a.cwxuct9ysyd6.us-west-2.rds.amazonaws.com -u admin -p"
+    "instance_b" = "mysql -h mysql-active-us-west-2-b.cwxuct9ysyd6.us-west-2.rds.amazonaws.com -u admin -p"
+    "instance_c" = "mysql -h mysql-active-us-west-2-c.cwxuct9ysyd6.us-west-2.rds.amazonaws.com -u admin -p"
+  }
+}
+group_replication_uuid = "4be16cb0-0bec-ca62-e169-966a54db4427"
+region1_parameter_group_a = "mysql-active-us-east-2-a-pg"
+region1_parameter_group_b = "mysql-active-us-east-2-b-pg"
+region1_parameter_group_c = "mysql-active-us-east-2-c-pg"
+region1_proxysql_admin = "18.218.171.57:6032"
+region1_proxysql_endpoint = "18.218.171.57"
+region1_rds_address_a = "mysql-active-us-east-2-a.cnhlgpb2a5r7.us-east-2.rds.amazonaws.com"
+region1_rds_address_b = "mysql-active-us-east-2-b.cnhlgpb2a5r7.us-east-2.rds.amazonaws.com"
+region1_rds_address_c = "mysql-active-us-east-2-c.cnhlgpb2a5r7.us-east-2.rds.amazonaws.com"
+region1_vpc_id = "vpc-0addfe3b50298ad45"
+region2_parameter_group_a = "mysql-active-us-west-2-a-pg"
+region2_parameter_group_b = "mysql-active-us-west-2-b-pg"
+region2_parameter_group_c = "mysql-active-us-west-2-c-pg"
+region2_proxysql_admin = "34.209.242.140:6032"
+region2_proxysql_endpoint = "34.209.242.140"
+region2_rds_address_a = "mysql-active-us-west-2-a.cwxuct9ysyd6.us-west-2.rds.amazonaws.com"
+region2_rds_address_b = "mysql-active-us-west-2-b.cwxuct9ysyd6.us-west-2.rds.amazonaws.com"
+region2_rds_address_c = "mysql-active-us-west-2-c.cwxuct9ysyd6.us-west-2.rds.amazonaws.com"
+region2_vpc_id = "vpc-04ca187ef21ab58c2"
